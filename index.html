@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison Lune Hair — Balayage, colour &amp; keratin in Tiong Bahru</title>
+<meta name="description" content="Boutique hair salon in Tiong Bahru. Balayage, colour, keratin and precision cuts. See prices, find your service and book online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a href="#top" class="logo" aria-label="Maison Lune Hair home">
+    <svg class="moon" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M15.5 3.5a8.5 8.5 0 1 0 5 15.3A7 7 0 0 1 15.5 3.5z" fill="currentColor"/></svg>
+    <span>Maison Lune<small>HAIR</small></span>
+  </a>
+  <nav class="menu" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#looks">Results</a>
+    <a href="#team">Stylists</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <span class="open-chip" id="openChip">…</span>
+  <a href="#book" class="btn btn-rose btn-sm">Book</a>
+</header>
+
+<nav class="rail" aria-label="Jump to section">
+  <a href="#top" data-sec="top"><span>Home</span></a>
+  <a href="#services" data-sec="services"><span>Services</span></a>
+  <a href="#quiz" data-sec="quiz"><span>Find your service</span></a>
+  <a href="#looks" data-sec="looks"><span>Results</span></a>
+  <a href="#team" data-sec="team"><span>Stylists</span></a>
+  <a href="#reviews" data-sec="reviews"><span>Reviews</span></a>
+  <a href="#book" data-sec="book"><span>Book</span></a>
+  <a href="#visit" data-sec="visit"><span>Visit</span></a>
+</nav>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-txt">
+      <p class="eyebrow">Boutique salon · Tiong Bahru</p>
+      <h1>Hair that grows out <em>beautifully.</em></h1>
+      <p class="lede">Soft balayage, honest colour advice and keratin that survives Singapore humidity. Three senior stylists, one calm space, no hard-selling.</p>
+      <div class="cta">
+        <a href="#book" class="btn btn-rose">Book an appointment</a>
+        <a href="#quiz" class="btn btn-line">Not sure what to book?</a>
+      </div>
+      <ul class="proof">
+        <li><strong>4.9</strong> on Google · 420 reviews</li>
+        <li><strong>Free</strong> 15-min colour consult</li>
+      </ul>
+    </div>
+    <figure class="hero-img">
+      <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=1200&h=1500&q=70" alt="Bright salon interior with styling chairs and mirrors" width="1200" height="1500">
+      <figcaption>Walk-ins welcome on weekdays</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec" id="services">
+    <div class="head">
+      <p class="eyebrow">Services &amp; prices</p>
+      <h2>Clear prices. <em>No surprises at the counter.</em></h2>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Service categories" id="svcTabs"></div>
+    <div class="svc-list" id="svcList" role="tabpanel"></div>
+    <p class="note">Prices are "from" and depend on length and density. Your stylist confirms the price before starting.</p>
+  </section>
+
+  <section class="sec tint" id="quiz">
+    <div class="quiz-wrap">
+      <div class="head">
+        <p class="eyebrow">Find your service</p>
+        <h2>Not sure what to book? <em>Three taps.</em></h2>
+      </div>
+      <div class="quiz" id="quizBox" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="looks">
+    <div class="head">
+      <p class="eyebrow">Results</p>
+      <h2>Drag to see the <em>difference.</em></h2>
+      <p class="sub">Slide the handle, or use your arrow keys. Like a look? Book it and we'll attach it to your appointment.</p>
+    </div>
+    <div class="looks-tabs" role="group" aria-label="Choose a look" id="lookTabs"></div>
+    <div class="ba" id="ba">
+      <img class="ba-after" id="baImg" alt="" width="1000" height="1000">
+      <div class="ba-before" id="baBefore"><img id="baImg2" alt="" width="1000" height="1000"></div>
+      <span class="ba-lab l">Before</span><span class="ba-lab r">After</span>
+      <input type="range" min="0" max="100" value="50" class="ba-range" id="baRange" aria-label="Before and after comparison">
+      <div class="ba-handle" id="baHandle" aria-hidden="true"><span>‹ ›</span></div>
+    </div>
+    <div class="look-cta">
+      <p id="lookName"></p>
+      <button type="button" class="btn btn-rose" id="lookBook">Book this look</button>
+    </div>
+    <p class="note">Demo: the "before" is the same sample photo toned down. Your real before/afters go here.</p>
+  </section>
+
+  <section class="sec tint" id="team">
+    <div class="head">
+      <p class="eyebrow">Stylists</p>
+      <h2>Senior hands only.</h2>
+    </div>
+    <div class="team" id="teamGrid"></div>
+  </section>
+
+  <section class="sec" id="reviews">
+    <div class="head">
+      <p class="eyebrow">Reviews</p>
+      <h2>In their words.</h2>
+    </div>
+    <div class="quotes" id="quotes"></div>
+  </section>
+
+  <section class="sec tint" id="book">
+    <div class="head">
+      <p class="eyebrow">Online booking</p>
+      <h2>Reserve your chair.</h2>
+      <p class="sub">Choose a service, a stylist and a time. You'll get a confirmation straight away.</p>
+    </div>
+    <form class="booker" id="booker" novalidate>
+      <ol class="steps" aria-label="Booking steps">
+        <li class="on">Service</li><li>Stylist</li><li>Time</li><li>Details</li>
+      </ol>
+      <fieldset class="step on" data-step="0">
+        <legend>What would you like?</legend>
+        <div class="opts" id="svcOpts"></div>
+        <div class="picked-cut" id="pickedCut" hidden></div>
+      </fieldset>
+      <fieldset class="step" data-step="1">
+        <legend>Choose your stylist</legend>
+        <div class="opts" id="barberOpts"></div>
+      </fieldset>
+      <fieldset class="step" data-step="2">
+        <legend>Pick a day and time</legend>
+        <div class="days" id="dayOpts"></div>
+        <div class="slots" id="slotOpts" aria-live="polite"></div>
+      </fieldset>
+      <fieldset class="step" data-step="3">
+        <legend>Your details</legend>
+        <label for="bName">Name <span aria-hidden="true">*</span></label>
+        <input id="bName" name="name" autocomplete="name" required>
+        <p class="err" id="errName" role="alert"></p>
+        <label for="bPhone">Mobile number <span aria-hidden="true">*</span></label>
+        <input id="bPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="8123 4567" required aria-describedby="phoneHelp">
+        <p class="help" id="phoneHelp">We'll text a reminder the day before.</p>
+        <p class="err" id="errPhone" role="alert"></p>
+        <div class="summary" id="summary"></div>
+      </fieldset>
+      <div class="nav-btns">
+        <button type="button" class="btn btn-line" id="backBtn" hidden>Back</button>
+        <button type="button" class="btn btn-rose" id="nextBtn" disabled>Next</button>
+      </div>
+    </form>
+    <div class="done" id="done" hidden tabindex="-1">
+      <div class="tick" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="36" height="36"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>You're booked.</h3>
+      <p id="doneText"></p>
+      <p class="demo-note">Demo: on your real site, this booking goes straight to your WhatsApp and owner dashboard.</p>
+      <div class="cta">
+        <a href="dashboard.html" class="btn btn-rose">See it in the dashboard</a>
+        <button class="btn btn-line" id="againBtn" type="button">Book another</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="head">
+      <p class="eyebrow">Visit</p>
+      <h2>Find us in Tiong Bahru.</h2>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Outlets" id="outTabs" hidden></div>
+    <div class="visit" id="visitPanel"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div>
+    <a href="#top" class="logo"><svg class="moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15.5 3.5a8.5 8.5 0 1 0 5 15.3A7 7 0 0 1 15.5 3.5z" fill="currentColor"/></svg><span>Maison Lune<small>HAIR</small></span></a>
+    <p>Demo website · Sample photos from Unsplash · Prices and details are placeholders.</p>
+  </div>
+  <p class="credit">Website &amp; dashboard demo by <strong>Haziq</strong> · WhatsApp <a href="https://wa.me/6587311188">+65 8731 1188</a></p>
+</footer>
+
+<a href="#book" class="float-book btn btn-rose">Book now</a>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="salon.js"></script>
+</body>
+</html>

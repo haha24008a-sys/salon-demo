@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Owner dashboard — Maison Lune Hair (demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dash">
+<header class="top">
+  <a href="index.html" class="logo"><svg class="moon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15.5 3.5a8.5 8.5 0 1 0 5 15.3A7 7 0 0 1 15.5 3.5z" fill="currentColor"/></svg><span>Maison Lune<small>OWNER DASHBOARD</small></span></a>
+  <span class="demo-pill">Demo data</span>
+  <div class="filters" role="group" aria-label="Time range">
+    <button type="button" class="chip" data-range="7" aria-pressed="true">7 days</button>
+    <button type="button" class="chip" data-range="30" aria-pressed="false">30 days</button>
+  </div>
+  <a href="index.html" class="btn btn-line btn-sm">View website</a>
+</header>
+
+<main class="dwrap">
+  <section class="tiles" id="tiles" aria-label="Key numbers"></section>
+
+  <section class="panel wide">
+    <div class="ph"><h2>Today's queue</h2><span class="muted" id="todayLabel"></span></div>
+    <div class="table-wrap"><table class="q" id="queue"></table></div>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h2>Revenue by day</h2><button type="button" class="tbl-btn" data-tbl="rev">Table</button></div>
+    <div class="chart" id="revChart"></div>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h2>Bookings per stylist</h2><button type="button" class="tbl-btn" data-tbl="barb">Table</button></div>
+    <div class="chart" id="barbChart"></div>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h2>Busiest hours</h2><button type="button" class="tbl-btn" data-tbl="hour">Table</button></div>
+    <p class="insight" id="hourInsight"></p>
+    <div class="chart" id="hourChart"></div>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h2>Revenue by service</h2><button type="button" class="tbl-btn" data-tbl="svc">Table</button></div>
+    <div class="chart" id="svcChart"></div>
+  </section>
+</main>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<footer class="foot"><p>Demo dashboard with sample data. Bookings you make on the demo website appear here live (stored in this browser only).</p><p class="credit">Built by <strong>Haziq</strong> · WhatsApp <a href="https://wa.me/6587311188">+65 8731 1188</a></p></footer>
+<script src="data.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>
